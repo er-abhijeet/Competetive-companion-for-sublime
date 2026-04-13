@@ -1,0 +1,14 @@
+{
+  "manifest_version": 3,
+  "name": "CF Problem Setup",
+  "version": "1.0",
+  "description": "Scrapes CF problem and sets up local environment",
+  "action": {
+    "default_title": "Setup CF Problem"
+  },
+  "permissions": ["activeTab", "scripting"],
+  "background": {
+    "service_worker": "background.js"
+  },
+  "host_permissions": ["*://codeforces.com/*", "http://localhost:10043/*"]
+}
